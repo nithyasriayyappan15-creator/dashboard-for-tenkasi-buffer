@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    display: flex;
+    font-family: Arial;
+}
+
+#map {
+    width: 70%;
+    height: 100vh;
+    padding: auto;
+    padding: auto;
+    
+}
+
+
+#dashboard {
+    width: 30%;
+    padding: 15px;
+    background: #111;
+    color: white;
+    overflow: auto;
+}
+
+.card {
+    background: #222;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 6px;
+    text-align: left;
+}
+
+th {
+    color: #4da6ff;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4da6ff;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3399ff;
+}
